@@ -14,7 +14,7 @@ A production-ready URL shortener built with Next.js 14, Supabase, and Upstash Re
 
 ## 🛠️ Tech Stack
 
-- **Framework**: Next.js 14 (App Router)
+- **Framework**: Next.js 16 (App Router)
 - **Database**: Supabase (PostgreSQL)
 - **Cache**: Upstash Redis (Serverless)
 - **Authentication**: Supabase Auth
